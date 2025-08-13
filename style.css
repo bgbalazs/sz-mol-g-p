@@ -1,0 +1,91 @@
+.container {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 55vh;
+  width: 400px;
+  gap: 10px;
+  border: 2px solid darkgrey;
+  border-radius: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.text {
+  display: flex;
+  width: 400px;
+  background-image: radial-gradient(lightgrey, dimgray);
+  height: 50px;
+  font-size: 40px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-weight: bolder;
+  letter-spacing: 10px;
+  color: white;
+  justify-content: center;
+  border-radius: 5px;
+}
+
+
+#calculation {
+  display: flex;
+  justify-content: center;
+  width: 400px;
+  height: 50px;
+  font-size: 60px;
+  background-color: white;
+  border: 3px solid lightgray;
+  padding: 0px;
+  gap: 10px;
+  border-radius: 5px;
+}
+
+.buttons {
+  display: grid;
+  width: 400px;
+  flex-wrap: wrap;
+  grid-template-columns: 95px 90px 90px 95px;
+  grid-template-rows: repeat(50px);
+  grid-auto-rows: 50px;
+  gap: 10px;
+}
+
+.equal {
+  display: grid;
+  grid-row: span 4;
+  height: 460px;
+}
+.btn-equal {
+  background-color: rgb(45, 45, 255);
+  color: black;
+  border-radius: 5px;
+  font-size: 20px;
+  transition-duration: 0.4s;
+}
+.btn-equal:hover {
+  background-color: lightblue;
+  color: white;
+}
+
+.btn-operator {
+  background-color: lightgrey;
+  color: black;
+  border-radius: 5px;
+  font-size: 20px;
+}
+.btn-operator:hover {
+  background-color: darkgrey;
+  color: white;
+}
+
+.btn-number {
+  background-color: whitesmoke;
+  color: black;
+  border-radius: 5px;
+  font-size: 20px;
+}
+.btn-number:hover {
+  background-color: darkgrey;
+  color: white;
+}

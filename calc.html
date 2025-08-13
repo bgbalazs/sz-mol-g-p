@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="text">CALCULATOR</div>
+
+        <div class="alert"> 
+           <div id="szamsor">.</div>
+        </div>
+
+        <form>
+            <div>
+                <label for="calculation"></label>
+                <input type="text" id="calculation" disabled value="">
+            </div>
+        </form>
+
+
+        <div class="buttons">
+            <button class="btn-operator" id="btn_op-add" value="+">+</button>
+            <button class="btn-operator" id="btn_op-sub" value="-">-</button>
+            <button class="btn-operator" id="btn_op-multi" value="x">x</button>
+            <button class="btn-operator" id="btn_op-div" value="÷">÷</button>
+
+            <button class="btn-number" id="btn_num-7" value="7">7</button>
+            <button class="btn-number" id="btn_num-8" value="8">8</button>
+            <button class="btn-number" id="btn_num-9" value="9">9</button>
+            <div class="equal">
+                <button class="btn-equal" id="btn_op-equal" value="=">=</button><br>
+            </div>
+            <button class="btn-number" id="btn_num-4" value="4">4</button>
+            <button class="btn-number" id="btn_num-5" value="5">5</button>
+            <button class="btn-number" id="btn_num-6" value="6">6</button>
+            <button class="btn-number" id="btn_num-1" value="1">1</button>
+            <button class="btn-number" id="btn_num-2" value="2">2</button>
+            <button class="btn-number" id="btn_num-3" value="3">3</button>
+            <button class="btn-number" id="btn_num-0" value="0">0</button>
+
+            <button class="btn-number" id="btn_point" value=".">.</button>
+            <button class="btn-number" id="btn_clear" value="C">C</button>
+
+        </div>
+
+    </div>
+    </div>
+
+
+
+
+
+    <script src="app.js" charset="UTF-8"> </script>
+</body>
+
+</html>
